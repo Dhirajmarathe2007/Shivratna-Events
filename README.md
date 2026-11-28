@@ -7,7 +7,7 @@ Shivratna Events is a responsive website designed to showcase wedding venues, pr
 The website focuses on an elegant visual experience, responsive layouts, accessibility, and straightforward navigation across desktop, tablet, and mobile devices.
 
 ## Overview
-
+Live Preview (https://dhirajmarathe2007.github.io/Shivratna-Events/)
 The project brings two wedding venues under one digital presence:
 
 - **Shivratna Lawns** — Outdoor wedding venue.
